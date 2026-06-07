@@ -1,0 +1,23 @@
+# Виртуальное окружение
+.venv/
+env/
+venv/
+ENV/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Секреты
+.env
+
+# Данные баз данных и моделей
+pgdata/
+redisdata/
+backend/model_weights/
+
+# Прочее
+.DS_Store
